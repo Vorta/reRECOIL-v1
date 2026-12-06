@@ -25,12 +25,8 @@ See the [dgVoodoo redistribution terms](licenses/dgVoodoo2.txt).
 
 ## Microsoft runtimes
 
-These components remain subject to Microsoft’s applicable license terms:
+Recoil uses the MFC runtime supplied by Windows. Setup obtains the older
+Microsoft C++ runtime using the player's original Recoil disc or supported image.
 
-| File | Version | Copyright notice |
-| --- | --- | --- |
-| `mfc42.dll` | `6.00.8168.0` | Copyright (C) Microsoft Corp. 1993-1998 |
-| `msvcp50.dll` | `5.00.7051` | Copyright (C) Microsoft Corp. 1981-1996 |
-
-Redistribution permissions for original Recoil materials and the Microsoft
-runtimes have not been verified by this project.
+The installed `notices` folder contains the project license and third-party
+notices for the installer and game.
